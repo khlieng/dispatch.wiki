@@ -13,7 +13,7 @@ After=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/home/dispatch/bin/dispatch -p 8082
+ExecStart=/home/dispatch/bin/dispatch
 User=dispatch
 Group=nogroup
 Restart=on-failure
@@ -31,4 +31,3 @@ WantedBy=default.target
 Note:
 - works on ubuntu 18.04, might need changes for other distributions
 - adding user to group 'users' might not be the best thing, adjust the useradd accordingly
-- port is hardcoded in .service file since starting dispatch won't automatically load configuration from default location
