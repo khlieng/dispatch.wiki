@@ -5,6 +5,8 @@ It assumes that dispatch is either started with `dispatch -a 127.0.0.1 -p 9999` 
     address = "127.0.0.1"
     port = 9999
 
+(If you're running dispatch in a container then 127.0.0.1 won't work, use address = "" or -a 0.0.0.0 as the address instead so that it will bind to any network interface.)
+
 Here is the nginx configuration, assuming your SSL certificates are issued by LetsEncrypt and are located in /etc/letsencrypt/live/dispatch.example.com. Don't forget to replace your_ip on listen lines.  
 
     server {
